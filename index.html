@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ancientcafe · minecraft</title>
+  <meta name="description" content="A small whitelist-only Minecraft Java server for friends of the ancient cafe. Request an invite.">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="ancientcafe minecraft home">
+      <img class="brand-logo" src="img/brand.png" alt="ancientcafe" width="220" height="46">
+      <span class="brand-tag">minecraft</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#server">the server</a>
+      <a href="#join">how to join</a>
+      <a href="#mods">mods</a>
+      <a href="#rules">rules</a>
+      <a class="nav-cta" href="#invite">request an invite</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pixels" aria-hidden="true"><i></i><i></i><i></i><i></i></span> ancientcafe · minecraft</p>
+        <h1>a cozy corner of the blocky&nbsp;world.</h1>
+        <p class="lede">
+          the ancient cafe's own minecraft server — a small, whitelist-only survival world
+          for friends of the cafe. no public chaos, no random griefers: just a nice place
+          to build, explore and hang out.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#invite">request an invite</a>
+          <a class="btn btn-ghost" href="#join">how to join</a>
+        </div>
+      </div>
+
+      <aside class="server-card" aria-label="Server details">
+        <p class="card-label">server address</p>
+        <div class="address-row">
+          <code class="address" id="server-address">mc.ancientcafe.tv</code>
+          <button class="copy-btn" id="copy-address" type="button" aria-label="Copy server address">copy</button>
+        </div>
+
+        <div class="status-row" id="status-row" aria-live="polite">
+          <span class="status-dot" id="status-dot"></span>
+          <span id="status-text">checking on the server…</span>
+        </div>
+
+        <dl class="server-facts">
+          <div>
+            <dt>edition</dt>
+            <dd>minecraft java</dd>
+          </div>
+          <div>
+            <dt>version</dt>
+            <dd id="fact-version">26.4.1 · fabric</dd>
+          </div>
+          <div>
+            <dt>players</dt>
+            <dd id="fact-players">— / 10</dd>
+          </div>
+          <div>
+            <dt>door</dt>
+            <dd>whitelist only</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="server">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-num">01</p>
+        <h2>the server</h2>
+        <p class="section-sub">what you're walking into</p>
+      </div>
+      <div class="menu">
+        <div class="menu-item">
+          <h3>the world</h3>
+          <p>survival, normal difficulty. the area around spawn is pre-generated so exploring
+            stays smooth, and the render distance is generous. build big, build weird,
+            just don't leave it half-wrecked.</p>
+        </div>
+        <div class="menu-item">
+          <h3>the door</h3>
+          <p>whitelist only, capped at ten players. every invite is approved by hand —
+            fill out the form below and we'll add your java username if it's a good fit.</p>
+        </div>
+        <div class="menu-item">
+          <h3>the build</h3>
+          <p>minecraft java edition 26.4.1 on the fabric modloader. all the mods are
+            server-side, so a vanilla 26.4.1 client can join as-is — no modpack to install.</p>
+        </div>
+        <div class="menu-item">
+          <h3>the machine</h3>
+          <p>runs on a little m4 pro at the cafe, reachable from anywhere at
+            <code>mc.ancientcafe.tv</code>. if it's down it'll be back soon — this is a
+            labor of love, not a hosting company.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-num">02</p>
+        <h2>how to join</h2>
+        <p class="section-sub">four small steps</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-num">1</span>
+          <div>
+            <h3>request an invite</h3>
+            <p>send the form at the bottom of this page with your minecraft java username.
+              we'll email you back once you're approved.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <div>
+            <h3>get whitelisted</h3>
+            <p>your username gets added to the whitelist by hand. only accounts on the list
+              can get through the door.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <div>
+            <h3>launch minecraft java 26.4.1</h3>
+            <p>the standard java edition launcher is all you need — vanilla works fine.
+              other versions might be refused at the door.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">4</span>
+          <div>
+            <h3>add the server</h3>
+            <p>multiplayer → add server → address <code>mc.ancientcafe.tv</code> → join.
+              the dns record sorts out the port for you.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="mods">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-num">03</p>
+        <h2>what's on tap</h2>
+        <p class="section-sub">the server-side mods (nothing for you to install)</p>
+      </div>
+      <ul class="mods">
+        <li><span class="mod-name">fabric api</span><span class="mod-desc">the glue that holds the other mods together</span></li>
+        <li><span class="mod-name">lithium</span><span class="mod-desc">ticks faster and uses less cpu, with no gameplay changes</span></li>
+        <li><span class="mod-name">ferritecore</span><span class="mod-desc">trims ram usage so the world stays light on its feet</span></li>
+        <li><span class="mod-name">chunky</span><span class="mod-desc">pre-generates terrain around spawn so exploring doesn't lag</span></li>
+        <li><span class="mod-name">universal graves</span><span class="mod-desc">when you die, your stuff waits for you in a grave instead of vanishing</span></li>
+        <li><span class="mod-name">carpet</span><span class="mod-desc">technical toolbox — fake players and handy admin tricks</span></li>
+        <li><span class="mod-name">spark</span><span class="mod-desc">profiler for the days the ticks get grumpy</span></li>
+        <li><span class="mod-name">polymer</span><span class="mod-desc">lets server-side extras work with ordinary vanilla clients</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="rules">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-num">04</p>
+        <h2>house rules</h2>
+        <p class="section-sub">short version: don't be a menace to the cafe</p>
+      </div>
+      <ol class="rules">
+        <li><b>be kind.</b> no harassment, slurs, or making the server unpleasant for other people.</li>
+        <li><b>no griefing or stealing.</b> don't break, burn or loot what you didn't build. ask before touching someone's stuff.</li>
+        <li><b>play fair.</b> no hacked clients, x-ray, auto-clickers or exploit abuse. if it feels cheaty, it probably is.</li>
+        <li><b>respect the land.</b> don't wreck spawn, don't lava-cast, and keep redstone machines from tanking the tick rate.</li>
+        <li><b>keep it friendly for everyone.</b> this is a cafe, not a warzone — chat and build accordingly.</li>
+        <li><b>have fun.</b> bring ideas, bring builds, bring a friend who'd fit right in.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section invite-section" id="invite">
+    <div class="wrap invite-grid">
+      <div class="invite-copy">
+        <div class="section-head">
+          <p class="section-num">05</p>
+          <h2>request an invite</h2>
+          <p class="section-sub">tell us who you are and we'll save you a seat</p>
+        </div>
+        <p>
+          we read every request and reply by email. your <b>minecraft java username</b> is
+          the important bit — it's what goes on the whitelist.
+        </p>
+        <p class="fine-print">
+          requests are delivered through formsubmit.co to <a href="mailto:ancientcafetv@gmail.com">ancientcafetv@gmail.com</a>.
+          no account needed, nothing stored on this site.
+        </p>
+      </div>
+
+      <div class="invite-card">
+        <div class="sent-banner" id="sent-banner" hidden role="status">
+          <h3>request received — thank you!</h3>
+          <p>your invite request is on its way to the cafe. keep an eye on your email
+            (and the spam folder, just in case) and we'll write back soon.</p>
+          <button class="btn btn-ghost btn-small" id="send-another" type="button">send another request</button>
+        </div>
+
+        <form id="invite-form" action="https://formsubmit.co/ancientcafetv@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Minecraft invite request — ancientcafe">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://mc.ancientcafe.tv/?sent=1#invite">
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="field">
+            <label for="ff-username">minecraft java username <span class="req">required</span></label>
+            <input id="ff-username" name="minecraft_username" type="text" required
+                   pattern="[A-Za-z0-9_]{3,16}" maxlength="16" autocomplete="username"
+                   autocapitalize="none" spellcheck="false" placeholder="e.g. ancientcafe">
+            <p class="field-hint">3–16 letters, numbers or underscores. java edition only — bedrock names won't work.</p>
+          </div>
+
+          <div class="field">
+            <label for="ff-email">email <span class="req">required</span></label>
+            <input id="ff-email" name="email" type="email" required
+                   autocomplete="email" placeholder="so we can write back">
+          </div>
+
+          <div class="field">
+            <label for="ff-name">what should we call you? <span class="opt">optional</span></label>
+            <input id="ff-name" name="your_name" type="text" maxlength="60" autocomplete="name"
+                   placeholder="your name or nickname">
+          </div>
+
+          <div class="field">
+            <label for="ff-connection">who invited you / how did you find the cafe? <span class="opt">optional</span></label>
+            <input id="ff-connection" name="connection" type="text" maxlength="160"
+                   placeholder="a friend, the cafe, a post…">
+          </div>
+
+          <div class="field">
+            <label for="ff-about">tell us a little about yourself <span class="opt">optional</span></label>
+            <textarea id="ff-about" name="about_you" rows="3" maxlength="800"
+                      placeholder="what do you like to do in minecraft? what are you hoping to build?"></textarea>
+          </div>
+
+          <div class="field field-check">
+            <label class="check-label">
+              <input id="ff-rules" name="agrees_to_rules" type="checkbox" value="yes" required>
+              <span>i've read the <a href="#rules">house rules</a> and i'm into it</span>
+            </label>
+          </div>
+
+          <button class="btn btn-primary btn-submit" id="invite-submit" type="submit">request an invite</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <a class="footer-brand" href="https://ancientcafe.tv">ancientcafe.tv</a>
+      <p class="footer-note">ancientcafe is a project about bringing people together through music — and now, also blocks.</p>
+    </div>
+    <p class="footer-note right">not an official minecraft product. not affiliated with mojang or microsoft.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
