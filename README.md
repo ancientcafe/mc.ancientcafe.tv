@@ -13,21 +13,28 @@ Published with GitHub Pages at **https://mc.ancientcafe.tv** (repo `ancientcafe/
 
 ## Invite form
 
-Static hosting, so the form posts directly to **Formsubmit.co**
-(`https://formsubmit.co/ancientcafetv@gmail.com`). Hidden fields:
+Static hosting, so the form posts (urlencoded, plain HTML POST — no CORS
+needed) to the cafe's intake endpoint:
 
-- `_subject`: "Minecraft invite request — ancientcafe"
-- `_template`: `table` (readable email layout)
-- `_captcha`: `false` (honeypot `_honey` field handles bots)
-- `_next`: `https://mc.ancientcafe.tv/?sent=1#invite` (shows the thank-you banner)
+`https://benfrancis-server-m4.tail3bd70d.ts.net/request`
 
-**First-time setup:** the very first submission triggers an activation email to
-ancientcafetv@gmail.com — click its activation link once and all later
-submissions arrive normally.
+That is `intake.py` on this Mac (`~/hermes/active/minecraft-dashboard/`,
+bound to 127.0.0.1:8100, published through **Tailscale Funnel**; LaunchAgent
+`com.benfrancis.mc-intake`). Intake validates, rate-limits per IP (5 per
+10 min, 120/h global), drops honeypot `_honey` fills silently, forwards to
+the dashboard's localhost-only `POST /api/invite-request`, then 303-redirects
+to `https://mc.ancientcafe.tv/?sent=1#invite` (shows the thank-you banner).
+Requests appear in the dashboard's **Whitelist → Requests** section with
+Whitelist / Dismiss buttons.
 
-Fields emailed per request: `minecraft_username` (required, Java 3–16
-`[A-Za-z0-9_]`), `email` (required reply-to), `your_name`, `connection`,
-`about_you`, `agrees_to_rules`.
+Fields: `minecraft_username` (required, Java 3–16 `[A-Za-z0-9_]`), `email`
+(required), `your_name`, `connection`, `about_you`, `agrees_to_rules=yes`
+(required).
+
+**Tailscale Funnel prerequisite:** Funnel must be enabled for the tailnet
+(one-time: `https://login.tailscale.com/f/funnel?node=npmZuRFkgi11CNTRL`).
+Check with `tailscale funnel status`; if the mapping is ever lost restore it
+with `tailscale funnel --bg 8100`.
 
 ## Live status
 
